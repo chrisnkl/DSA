@@ -1,4 +1,4 @@
-package array;
+package nikolaou.christos.array;
 
 import java.util.Arrays;
 

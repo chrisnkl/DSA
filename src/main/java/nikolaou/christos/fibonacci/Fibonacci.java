@@ -1,4 +1,4 @@
-package fibonacci;
+package nikolaou.christos.fibonacci;
 
 public class Fibonacci {
 
